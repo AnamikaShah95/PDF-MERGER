@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=40&layers=00000000&padTop=10&duration=3000&pause=1000&color=A855F7&background=FFFFFF00&center=true&vCenter=true&width=700&height=90&lines=PDF+Merger;Combine+Multiple+PDFs+Easily;Fast.+Secure.+In-Memory." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Stencil&weight=800&size=40&layers=00000000&padTop=10&duration=3000&pause=1000&color=FBBF24&background=FFFFFF00&center=true&vCenter=true&width=700&height=90&lines=PDF+MERGER;COMBINE+MULTIPLE+PDFS+EASILY;FAST.+SECURE.+IN-MEMORY." alt="Typing SVG" />
   </a>
 </p>
 
@@ -9,8 +9,6 @@
   <img src="https://img.shields.io/badge/Streamlit-1.25%2B-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Security-In--Memory-emerald?style=for-the-badge" alt="Security-In-Memory">
 </p>
-
----
 
 ## 📌 Project Overview
 **PDF Merger** ek simple aur powerful tool hai jo multiple PDF files ko aapas mein combine karke ek single document banata hai. Yeh project Python mein bana hai aur isme do variants available hain: ek elegant graphical frontend (**Streamlit**) aur ek quick lightweight command-line engine (**CLI**).
